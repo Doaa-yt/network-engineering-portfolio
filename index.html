@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Doaa Al-Gayyali — ICT Engineering student focused on network engineering, infrastructure, and automation.">
+  <title>Doaa Al-Gayyali | Network Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">DA</span><span>DOAA AL-GAYYALI</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> NETWORK ENGINEERING · IT INFRASTRUCTURE</p>
+        <h1>Building reliable networks.<br><em>Automating</em> infrastructure.</h1>
+        <p class="intro">I'm Doaa, an ICT Engineering student at JAMK University of Applied Sciences in Finland, developing practical skills in network engineering, switching, routing, and infrastructure automation.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Explore projects <span>↘</span></a><a class="button secondary" href="https://github.com/Doaa-yt" target="_blank" rel="noreferrer">GitHub profile ↗</a></div>
+        <div class="hero-meta"><span>BASED IN EUROPE</span><span>ICT ENGINEERING</span><span>NETWORK & SYSTEMS</span></div>
+      </div>
+      <div class="network-art" aria-label="Abstract network topology illustration">
+        <div class="art-label">NETWORK / TOPOLOGY_01</div>
+        <svg viewBox="0 0 520 420" role="img" aria-label="Connected network nodes">
+          <defs><linearGradient id="line" x1="0" x2="1"><stop stop-color="#65e0c2"/><stop offset="1" stop-color="#7186ff"/></linearGradient></defs>
+          <path class="wire" d="M260 205 L115 95 L55 210 M260 205 L405 95 L465 210 M260 205 L115 315 L55 210 M260 205 L405 315 L465 210 M115 95 L405 95 M115 315 L405 315 M55 210 L260 205 L465 210"/>
+          <path class="wire faint" d="M115 95 L115 315 M405 95 L405 315 M55 210 L115 95 M465 210 L405 315"/>
+          <rect class="core" x="202" y="147" width="116" height="116" rx="18"/><text x="260" y="198" text-anchor="middle" class="core-text">CORE</text><text x="260" y="220" text-anchor="middle" class="core-sub">SWITCH</text>
+          <g class="node"><circle cx="115" cy="95" r="28"/><text x="115" y="100">V10</text></g>
+          <g class="node"><circle cx="405" cy="95" r="28"/><text x="405" y="100">V20</text></g>
+          <g class="node"><circle cx="55" cy="210" r="28"/><text x="55" y="215">GW</text></g>
+          <g class="node"><circle cx="465" cy="210" r="28"/><text x="465" y="215">DNS</text></g>
+          <g class="node"><circle cx="115" cy="315" r="28"/><text x="115" y="320">V30</text></g>
+          <g class="node"><circle cx="405" cy="315" r="28"/><text x="405" y="320">V50</text></g>
+          <circle class="spark" cx="260" cy="205" r="5"/>
+        </svg>
+        <div class="art-foot"><span>SEGMENTATION</span><span>ROUTING</span><span>AUTOMATION</span></div>
+      </div>
+      <div class="hero-index">01 / PORTFOLIO</div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading"><p class="eyebrow">01 — PROFILE</p><h2>Engineering mindset.<br><em>Practical approach.</em></h2></div>
+      <div class="about-body"><p class="large-copy">I enjoy understanding how infrastructure components work together — from VLAN segmentation and switching to routing, network services, and automated configuration.</p><p>My experience comes from hands-on academic labs and infrastructure design work. I focus on documenting configurations, validating connectivity, troubleshooting issues, and learning how to make network environments more consistent and maintainable.</p><div class="facts"><div><strong>JAMK</strong><span>University of Applied Sciences</span></div><div><strong>ICT</strong><span>Bachelor's degree studies</span></div><div><strong>FOCUS</strong><span>Networks & infrastructure</span></div></div></div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-top"><div><p class="eyebrow">02 — SELECTED WORK</p><h2>Projects & <em>practice</em></h2></div><p class="section-note">Selected academic labs and infrastructure design work. Each project highlights the technologies, approach, and validation involved.</p></div>
+      <div class="project-grid">
+        <article class="project-card featured"><div class="project-number">PROJECT 01 <span>NETWORK AUTOMATION</span></div><div class="project-visual automation"><div class="terminal"><div class="terminal-bar"><i></i><i></i><i></i><b>ansible-playbook</b></div><p><span>$</span> ansible-playbook deploy.yml</p><p class="muted">PLAY [Configure EXOS switches]</p><p class="success">✓ sw01 · configuration applied</p><p class="success">✓ sw02 · configuration applied</p><p class="success">✓ sw03 · configuration applied</p><p class="success">✓ sw04 · configuration applied</p><p class="muted">PLAY RECAP · successful run</p></div></div><h3>Enterprise Network Automation & Configuration</h3><p>Automated repeatable configuration across four ExtremeXOS switches using Ansible and Jinja2 templates. Organized shared VLAN settings and device-specific port configuration, generated configurations, created backups, and verified deployment.</p><div class="tags"><span>Ansible</span><span>Jinja2</span><span>ExtremeXOS</span><span>Configuration management</span></div></article>
+        <article class="project-card"><div class="project-number">PROJECT 02 <span>SWITCHING</span></div><div class="project-visual vlan"><div class="vlan-row"><b>VLAN 10</b><span>USERS</span><small>Access</small></div><div class="vlan-row"><b>VLAN 20</b><span>SERVERS</span><small>Tagged</small></div><div class="vlan-row"><b>VLAN 30</b><span>SHARED SERVICES</span><small>Tagged</small></div><div class="vlan-row"><b>VLAN 50</b><span>TESTING</span><small>Gateway</small></div></div><h3>VLAN Segmentation & Switching Infrastructure</h3><p>Designed and configured VLAN separation across multiple switches, including tagged trunk links and untagged endpoint access ports. Used a dedicated test VLAN and checked network reachability.</p><div class="tags"><span>VLANs</span><span>802.1Q concepts</span><span>Switching</span><span>IP addressing</span></div></article>
+        <article class="project-card"><div class="project-number">PROJECT 03 <span>ROUTING & SERVICES</span></div><div class="project-visual routing"><div class="route-box"><span>CLIENT</span><b>10.50.50.0/24</b></div><div class="route-arrow">↓ <small>VLAN 50</small></div><div class="route-box gateway"><span>VYOS ROUTER</span><b>10.50.50.1</b></div><div class="route-arrow">↓ <small>NAT · DNS</small></div><div class="route-box internet"><span>UPSTREAM</span><b>Internet</b></div></div><h3>Routing, NAT & Network Services</h3><p>Configured a VyOS VLAN sub-interface as the test network gateway, DHCP WAN connectivity, a default route, source NAT masquerading, and DNS forwarding. Tested gateway access, external connectivity, and name resolution.</p><div class="tags"><span>VyOS</span><span>Routing</span><span>NAT</span><span>DHCP / DNS</span></div></article>
+        <article class="project-card"><div class="project-number">PROJECT 04 <span>VIRTUAL INFRASTRUCTURE</span></div><div class="project-visual virtual"><div class="vm-layer"><span>VIRTUAL ENVIRONMENT</span><b>Proxmox VE</b></div><div class="vm-branches"><div><b>vmbr0</b><small>Management / external</small></div><div><b>vmbr1</b><small>Internal · VLAN-aware</small></div></div><div class="vm-foot">KVM · QEMU · LXC</div></div><h3>Virtual Networking & Infrastructure Design</h3><p>Researched Proxmox architecture and planned virtual networking, including bridge roles, VLAN-aware bridge configuration, IP addressing strategy, and network documentation. This work focused on research and design rather than a production deployment.</p><div class="tags"><span>Proxmox VE</span><span>Virtual networking</span><span>VLAN design</span><span>KVM / LXC</span></div></article>
+        <article class="project-card"><div class="project-number">PROJECT 05 <span>SECURITY</span></div><div class="project-visual security"><div class="shield">◇</div><div class="rule"><span>INBOUND</span><b>ALLOW</b><small>Required service</small></div><div class="rule"><span>UNNEEDED</span><b class="deny">DENY</b><small>Restricted traffic</small></div><div class="rule"><span>POLICY</span><b>VERIFY</b><small>Connectivity checks</small></div></div><h3>Network Security & Traffic Management</h3><p>Practised firewall rule configuration in Proxmox VE to control permitted and denied network traffic, with attention to access requirements and connectivity verification.</p><div class="tags"><span>Proxmox Firewall</span><span>Traffic rules</span><span>Network security</span></div></article>
+        <article class="project-card"><div class="project-number">PROJECT 06 <span>INFRASTRUCTURE</span></div><div class="project-visual infra"><div class="infra-node"><b>LINUX</b><span>Ansible automation</span></div><div class="infra-node"><b>WINDOWS SERVER</b><span>AD · DNS · GPO</span></div><div class="infra-node"><b>GOOGLE CLOUD</b><span>VM · Apache</span></div></div><h3>Systems & Cloud Infrastructure</h3><p>Related infrastructure practice includes Linux server automation with Ansible, Windows Server Active Directory and Group Policy configuration, and Google Cloud virtual machine setup with Apache.</p><div class="tags"><span>Linux</span><span>Windows Server</span><span>Active Directory</span><span>Google Cloud</span></div></article>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-heading"><p class="eyebrow">03 — TOOLKIT</p><h2>Technical <em>skills</em></h2></div>
+      <div class="skill-groups">
+        <div class="skill-group"><span class="skill-index">01</span><div><h3>Networking</h3><p>VLANs · Switching · Routing fundamentals · IP addressing & subnetting · DNS · DHCP · NAT · SSH · ICMP</p></div></div>
+        <div class="skill-group"><span class="skill-index">02</span><div><h3>Automation</h3><p>Ansible · Jinja2 · YAML · Inventory management · Configuration templates · Backups · Idempotency concepts</p></div></div>
+        <div class="skill-group"><span class="skill-index">03</span><div><h3>Infrastructure</h3><p>Proxmox VE · Linux · Windows Server · Active Directory · Google Cloud · Docker · Kubernetes fundamentals</p></div></div>
+        <div class="skill-group"><span class="skill-index">04</span><div><h3>Ways of working</h3><p>Technical documentation · Troubleshooting · Connectivity testing · Structured configuration · Continuous learning</p></div></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact"><p class="eyebrow">04 — LET'S CONNECT</p><h2>Interested in building<br>better <em>infrastructure?</em></h2><p>I'm open to opportunities in junior network engineering, IT infrastructure, and network operations.</p><div class="contact-links"><a href="https://github.com/Doaa-yt" target="_blank" rel="noreferrer">GitHub ↗</a><a href="mailto:">Email me ↗</a></div><p class="contact-hint">Add your preferred professional email address to the email link before publishing.</p></section>
+  </main>
+  <footer><span>© <span id="year"></span> DOAA AL-GAYYALI</span><span>NETWORK ENGINEERING PORTFOLIO</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
